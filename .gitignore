@@ -1,0 +1,23 @@
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Dependencies/build output
+node_modules/
+dist/
+build/
+.next/
+.vite/
+
+# Local environment
+.env
+.env.*
+!.env.example
+
+# Generated files
+*.log
+*.tmp
+*.cache
+
